@@ -3,6 +3,8 @@ JAOPCACustom is a addon to JAOPCA that enables modpack devs to add their own mat
 ## JSON Specification
 Go here:  
 https://gist.github.com/TheLMiffy1111/cf309b18d016cb5c7feb07864ab7b098
+Example:
+https://gist.github.com/TheLMiffy1111/83f91174b8069d5b1c01cb28e82fa5e1
 ## Where assets go
 Note: Usage with Resource Loader is highly recommended!  
 Every emtry created by this mod will search for assets with their name in jaopca's resource domain.    
