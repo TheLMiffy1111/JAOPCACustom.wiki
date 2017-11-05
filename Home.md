@@ -10,5 +10,5 @@ Note: Usage with Resource Loader is highly recommended!
 Every emtry created by this mod will search for assets with their name in jaopca's resource domain.    
 Item models will go to jaopca/models/item.  
 Blockstate files will go to jaopca/blockstates.  
-Fluid blockstate files will go to jaopca/blockstates/fluids.  
+Fluid blockstate files will go to jaopca/blockstates/fluid.  
 Create every other file as if one were making a resourcepack.
